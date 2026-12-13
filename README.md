@@ -80,3 +80,7 @@ The text and scripts are original. Ideas and facts were drawn from:
 [GitHub Spec Kit](https://github.com/github/spec-kit) (requirements before plan before tasks),
 [arc42](https://arc42.org/overview), the [C4 model](https://c4model.com) and [MADR](https://github.com/adr/madr) (architecture and decision records), and the
 [vibe-coding security checklist](https://github.com/boxed-dev/vibe-coding-security).
+
+## License
+
+[MIT](LICENSE)

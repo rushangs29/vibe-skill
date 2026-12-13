@@ -13,5 +13,6 @@
     "prd",
     "architecture",
     "technical-design"
-  ]
+  ],
+  "license": "MIT"
 }
