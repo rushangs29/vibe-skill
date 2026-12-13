@@ -1,0 +1,13 @@
+{
+  "name": "vibe-skill",
+  "owner": {
+    "name": "vibe-skill"
+  },
+  "plugins": [
+    {
+      "name": "vibe-skill",
+      "source": "./",
+      "description": "Planning documents, coding standards, security and launch checks for vibe-coded websites and apps."
+    }
+  ]
+}
