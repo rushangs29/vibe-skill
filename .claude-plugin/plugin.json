@@ -1,6 +1,6 @@
 {
   "name": "vibe-skill",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Plan, build and launch vibe-coded websites and apps: project documents before coding, coding standards while building, and a full safety check before launch. One beginner command for each end.",
   "keywords": [
     "security",

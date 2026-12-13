@@ -29,7 +29,7 @@ Read what exists first: the conversation, notes, designs, code. Then ask at most
 4. Where are the users, and roughly how many at first?
 5. Any deadline, monthly budget, or tool you already use?
 
-"I don't know" is fine: choose a sensible default and list it as an assumption. Don't ask beginners to choose a database or framework; recommend one. If you can't ask, continue with clearly marked assumptions.
+"I don't know" is fine: choose a sensible default and list it as an assumption. Don't ask beginners to choose a database or framework; recommend one. If you can't ask, finish the documents with clearly marked assumptions.
 
 ## 3. Write the documents
 
@@ -68,4 +68,4 @@ Then, with their approval:
 2. Build the first slice of the plan.
 3. Run [vibe-secure-all](../vibe-secure-all/SKILL.md) before launch.
 
-Don't start coding until they agree, unless they already asked you to build it.
+**Planning ends here.** This applies to small projects too, however quick they'd be to build. Code written now would lock in guesses the owner hasn't seen. "Use your best guess" or "I can't answer questions" permits assumptions in the documents; it doesn't approve the build. Create only the documents, then stop and ask whether to start. Continue into code only if they asked for the finished product as well as the plan.
